@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+data/
+configs/
+results/
+records/
+materials/
+checks/
+logs/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.jsonl
+*.npz
+*.log
+.env
